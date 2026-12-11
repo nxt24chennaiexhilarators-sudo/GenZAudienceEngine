@@ -1,0 +1,10 @@
+{
+  "targets": {
+    "default": {
+      "stackArn": "arn:aws:cloudformation:us-west-2:253450826538:stack/AgentCore-GenZAudienceEngine-default/fa26c8b0-f49b-11f1-a063-0afeb8aa52cf",
+      "resources": {
+        "credentials": {}
+      }
+    }
+  }
+}
